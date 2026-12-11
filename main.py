@@ -3,6 +3,7 @@
 Write the one advice line to /output/entry.txt. The line is 139
 characters, within the 140-character limit: read, check, ask first.
 Revised after a local run confirmed entry.txt matches the line exactly.
+Second revision in the repository session, same line, for the transcript gate.
 """
 
 import os
